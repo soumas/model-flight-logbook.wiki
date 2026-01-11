@@ -12,5 +12,11 @@ TDB
 
 ## Installation
 
+mkdir mfl
+cd mfl
+wget -q https://github.com/soumas/model-flight-logbook/raw/refs/heads/main/installer/server-installer.sh
+chmod +x server-installer.sh
+./server-installer.sh
+
 
 ## TODO
