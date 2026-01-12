@@ -8,8 +8,11 @@ In erster Linie entwickle ich das Logbuch maßgeschneidert für meinen Verein. D
 <br/>
 <img src="https://github.com/soumas/model-flight-logbook/raw/refs/heads/main/mfl_systemuebersicht.drawio.svg" width="100%">
 
-# Server
-Der Server wurde in Python programmiert und kann daher auf vielen Systemen, wie Linux, Windows, macOS, usw. betrieben werden. Weitere Informationen und eine Installationsanleitung befinden sich im Unterordner [server](./server/).
+## MFL Server
+Der Server wurde in Python programmiert und kann daher auf vielen Systemen, wie Linux, Windows, macOS, usw. betrieben werden.
 
-# Terminal
-Das "Model Flight Logbook Terminal" wurde in Flutter programmiert und kann daher für Web (JS), Linux, Windows, MacOS, Android und iOS kompiliert werden. Weitere Informationen und eine Installationsanleitung befinden sich im Unterordner [terminal](./terminal/).
+## MFL Terminal
+Das "MFL Terminal" wurde in Flutter programmiert und kann daher für Web (JS), Linux, Windows, MacOS, Android und iOS kompiliert werden.
+
+## MFL Admin
+MFL Admin dient zur Administration und wurde in VueJS programmiert.
